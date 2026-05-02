@@ -12,8 +12,8 @@ Simple terminal-based usage
 
 ⚙️ How to Use
 Clone the repository
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/aishasaeed-se/excel_csv_data_cleaning_python_script.git
+cd excel_csv_data_cleaning_python_script
 
 Install dependencies
 pip install -r requirements.txt
